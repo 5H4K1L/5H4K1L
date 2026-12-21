@@ -27,4 +27,3 @@ something is being built. it will appear when it is ready.
 - [Kali-Cubie-A5E](https://github.com/5H4K1L/Kali-Cubie-A5E) — headless Kali CLI image
 - [Portfolio](https://5h4k1l.github.io/Personal-Portfolio-Repository/)
 
-No name. No face. Just commits.
